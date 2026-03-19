@@ -1,5 +1,5 @@
 # AI Tools Galaxy 2.0
-This project contains useful AI tools 🚀
+This project contains useful AI tools 
 
 The most comprehensive directory of AI tools, built with Next.js 15, React 19, and Node.js.
 
